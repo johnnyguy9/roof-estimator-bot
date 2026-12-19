@@ -1,6 +1,6 @@
 # Roof Estimator
 
-Serverless function that turns a street address into a priced roof replacement estimate. It measures the roof from Google's Solar API building model, converts the area to roofing squares, applies a waste buffer and a pricing matrix, and writes the total back to the lead's CRM record. It runs in production behind a GoHighLevel workflow for a roofing contractor.
+Serverless function that turns a street address into a priced roof replacement estimate. It measures the roof from Google's Solar API building model, converts the area to roofing squares, applies a waste buffer and a pricing matrix, and writes the total back to the lead's CRM record. It was built for a roofing contractor's GoHighLevel workflow and deploys as a single Vercel function.
 
 **Stack:** Node.js 20 (ES modules, native `fetch`, zero runtime dependencies), Vercel Functions, Google Geocoding API, Google Solar API, GoHighLevel (LeadConnector) API v2.
 
