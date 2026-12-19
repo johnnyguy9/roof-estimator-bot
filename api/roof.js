@@ -373,8 +373,7 @@ async function updateGhlTotalEstimate(contactId, total) {
   let cleanFieldKey = fieldKey.replace(/^contact\./, '');
   
   console.log("🔑 Cleaned field key:", cleanFieldKey);
-  console.log("🔑 Token prefix:", token.substring(0, 20) + "...");
-  console.log("🔑 Token length:", token.length, "chars");
+  console.log("🔑 Token configured (length:", token.length, "chars)");
 
   const url = `https://services.leadconnectorhq.com/contacts/${contactId}`;
   
